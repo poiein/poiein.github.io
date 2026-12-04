@@ -74,13 +74,13 @@ enableGitInfo = false
       threshold = 0.3
       distance = 100
       ignoreLocation = false
-    # LoveIt 新增 | 0.4.0 Pagefind 配置
+    #  Pagefind 配置
     [params.search.pagefind]
       # Pagefind 索引所在目录, 相对于 baseURL
       basePath = "/_pagefind/"
 
   [params.social]
-    GitHub = "https://github.com/poiein"
+    GitHub = "poiein"
 
   # LoveIt CHANGED | 0.2.0 Page global config
   [params.page]
